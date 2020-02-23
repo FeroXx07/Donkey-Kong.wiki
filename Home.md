@@ -1,4 +1,4 @@
-# Group name: Donkey Kong
+# Kobra Productions: Donkey Kong
 
 Logo:
 
