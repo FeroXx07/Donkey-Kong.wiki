@@ -7,3 +7,5 @@ The story is very simple, and it consists of Pauline, a woman who is kidnapped b
 # Analysis of each level
 
 The game has 4 levels. Each level is analyzed and it's content, items and enemies are described below. Note that there are no hitpoints due to the fact that all enemies are on one-hit.
+
+Each level introduces new mechanics and it becomes more difficult than the previous level.
