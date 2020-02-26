@@ -79,3 +79,5 @@ The game has 4 levels. Each level is analyzed and it's content, items and enemie
 
 # Gameplay
 
+The objective in the game is to climb until you reach the top where another level starts until the fourth level, where the game ends. In the first level, you have to avoid obstacles like barrels jumping, Donkey Kong throws these barrels, and they can fall through the end of the each line or through the ladders. And these barrels will stop continuing on the height level of each line where Mario is. If he's on a ladder, the barrels will fall out of the map on the height of the destination of the actual ladder.
+
