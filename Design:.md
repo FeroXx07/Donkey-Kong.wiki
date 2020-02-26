@@ -22,5 +22,5 @@ The game has 4 levels. Each level is analyzed and it's content, items and enemie
 |    ![](https://user-images.githubusercontent.com/59049844/75349433-10078d80-58a5-11ea-9059-9a015b5e3988.png)       | Yellow Barrel|300| Barrels that move both horizontally and vertically that will kill the player if he touches it.|
 |  ![](https://user-images.githubusercontent.com/59049844/75351014-bbb1dd00-58a7-11ea-8b4a-99b96ed64707.png)  | Blue Barrel|500| Same as yellow barrel but if touches a oil barrel, a fireball will spawn.|
 |      ![](https://user-images.githubusercontent.com/59049844/75351054-c8363580-58a7-11ea-9efb-0ae0011b04ce.png)      | Fire Ball|| Enemies that follow the player.|
- | ![](https://user-images.githubusercontent.com/59049844/75351101-db490580-58a7-11ea-8354-234c5cfd5143.png)|Blue Fire Ball| |As a normal fire ball but vulnerable.
+ | ![](https://user-images.githubusercontent.com/59049844/75351101-db490580-58a7-11ea-8354-234c5cfd5143.png)|Blue Fire Ball|800|As a normal fire ball but vulnerable.
 |      ![]( https://user-images.githubusercontent.com/59049844/75349554-4b09c100-58a5-11ea-9ede-9b1d6dd9fe77.png )   | Donkey kong|| Boss whos moves horizontally and kills the player he touches him.|
