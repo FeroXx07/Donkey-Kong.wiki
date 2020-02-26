@@ -25,3 +25,22 @@
 
 ## Bonus Running Out
 ![](https://user-images.githubusercontent.com/20298478/75381775-ad7cb480-58d9-11ea-9581-2ebb63a82df4.png)
+
+# Sound Effects
+## JumpMan Walking
+
+## JumpMan Jumping (X)
+
+## JumpMan Dies (X)
+
+## Donkey Kong SFX (X)
+
+## Donkey Kong Defeated (X)
+
+## Collecting/Destroying item (X)
+
+## Avoiding a barrel (X)
+
+## Jumper SFX (X)
+
+## Falling (x)
