@@ -88,4 +88,8 @@ In the third level, there are two vertical elevators, on with upwards sense, oth
 In the fourth and final level the player in order to defeat Kong has to remove some bolts by passing on them to make fall him.
 There is one enemy that is common at all levels, and that is the fireball. These enemies can be defeated by a power-up, which is the hammer, as well you can allso destroy barrels for extra points.
 
+# Controls
+![](https://user-images.githubusercontent.com/59049844/75369035-f2492100-58c2-11ea-9592-1913f65dd63a.png)
+
+ 
 
