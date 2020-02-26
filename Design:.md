@@ -58,6 +58,25 @@ The game has 4 levels. Each level is analyzed and it's content, items and enemie
 |![](https://user-images.githubusercontent.com/59049844/75354475-4fd27300-58ad-11ea-91ff-5e2466883591.png)|Fire Ball|| Enemies that follow the player.|
 |![](https://user-images.githubusercontent.com/59049844/75354597-87411f80-58ad-11ea-880b-f0a21648670e.png)|Blue Fire Ball|800|As a normal fireball but vulnerable.
 |![](https://user-images.githubusercontent.com/59049844/75354690-b35ca080-58ad-11ea-8643-2a67933a7167.png)|Donkey kong|| Boss whos moves horizontally and kills the player he touches him.|
-|![](https://user-images.githubusercontent.com/59049844/75356305-12231980-58b0-11ea-9ab9-a1010899c72a.png)|Jumper||Its jump pattern is a cosinus|
+|![](https://user-images.githubusercontent.com/59049844/75356305-12231980-58b0-11ea-9ab9-a1010899c72a.png)|Jumper||Its jump pattern is a cosinus.|
+
+
+## Level 4
+### Items
+| __Image__ | __Name__   | __Points__ | __Description__ | 
+|-----------|------------|------------|------------|
+|![](https://user-images.githubusercontent.com/59049844/75353821-4dbbe480-58ac-11ea-9e65-314cf0d9fe9e.png)|Hammer|-------|Gives the player the ability to kill small enemies and destroy items|
+|![](https://user-images.githubusercontent.com/59049844/75353440-b3f43780-58ab-11ea-8859-88b0766671f8.png)|Purse|300|Pick up bonus points item|
+|![](https://user-images.githubusercontent.com/59049844/75353374-97f09600-58ab-11ea-8e16-0b1ce5ab4aba.png)|Umbrella|300|Pick up bonus points item|
+|![](https://user-images.githubusercontent.com/59049844/75353584-f6b60f80-58ab-11ea-9287-da33799f03c2.png)|Something|300|Pick up bonus points item|
+
+### Enemies
+| __Image__ | __Name__   | __Points__ | __Description__ | 
+|-----------|------------|------------|------------|
+|![](https://user-images.githubusercontent.com/59049844/75356623-7d6ceb80-58b0-11ea-9601-d8f21215fb1d.png)|Fire Ball 2|| Enemies that follow the player and can respown.|
+|![](https://user-images.githubusercontent.com/59049844/75357388-975afe00-58b1-11ea-9c38-0ce9dadd11c4.png)|Blue Fire Ball 2|800|As a normal fireball 2 but vulnerable.
+|![](https://user-images.githubusercontent.com/59049844/75354690-b35ca080-58ad-11ea-8643-2a67933a7167.png)|Donkey kong|| Boss whos moves horizontally and kills the player he touches him.|
+
+
 
 
