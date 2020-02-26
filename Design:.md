@@ -85,11 +85,11 @@ In the second level, there are no more barrels, but there are conveyor belts wit
 
 In the third level, there are two vertical elevators, on with upwards sense, other with downwards sense. Also, there is a new enemy that jumps in cosinus pattern and in the ends fall, with another generated in its initial position.
 
-In the fourth and final level the player in order to defeat Kong has to remove some bolts by passing on them to make fall him.
-There is one enemy that is common at all levels, and that is the fireball. These enemies can be defeated by a power-up, which is the hammer, as well you can allso destroy barrels for extra points.
+In the fourth and final level, the player in order to defeat Kong has to remove some bolts by passing on them to make fall him.
+There is one enemy that is common at all levels, and that is the fireball. These enemies can be defeated by a power-up, which is the hammer, as well you can all so destroy barrels for extra points.
 
 # Controls
 ![](https://user-images.githubusercontent.com/59049844/75369035-f2492100-58c2-11ea-9592-1913f65dd63a.png)
-
+The game used the Radar Scope cabinets and its own version of the arcade cabinets, essentially composed by 4-way joystick and various buttons, of which one is reserved for jumping.
  
 
