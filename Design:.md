@@ -12,17 +12,17 @@ The game has 4 levels. Each level is analyzed and it's content, items and enemie
 ### Items
 | __Image__ | __Name__   | __Points__ | __Description__ | 
 |-----------|------------|------------|------------|
-|        ![](https://user-images.githubusercontent.com/59049844/75348890-f31e8a80-58a3-11ea-8dca-b55ff2c0eaf8.png)    | Hammer     |--------| Gives player the ability to kill small enemies|
+|        ![](https://user-images.githubusercontent.com/59049844/75353821-4dbbe480-58ac-11ea-9e65-314cf0d9fe9e.png)    | Hammer     |--------| Gives player the ability to kill small enemies|
 
 
 ### Enemies
 | __Image__ | __Name__   | __Points__ | __Description__ | 
 |-----------|------------|------------|------------|
-|      ![](https://user-images.githubusercontent.com/59049844/75349105-63c5a700-58a4-11ea-8587-bf4c4eda1920.png)     | Oil Barrel|| Static fire barrel that if a player touches its fires, he dies.|
-|    ![](https://user-images.githubusercontent.com/59049844/75349433-10078d80-58a5-11ea-9059-9a015b5e3988.png)       | Yellow Barrel|300| Barrels that move both horizontally and vertically that will kill the player if he touches it.|
-|  ![](https://user-images.githubusercontent.com/59049844/75351014-bbb1dd00-58a7-11ea-8b4a-99b96ed64707.png)  | Blue Barrel|500| Same as yellow barrel but if touches a oil barrel, a fireball will spawn.|
-|      ![](https://user-images.githubusercontent.com/59049844/75351054-c8363580-58a7-11ea-9efb-0ae0011b04ce.png)      | Fire Ball|| Enemies that follow the player.|
- | ![](https://user-images.githubusercontent.com/59049844/75351101-db490580-58a7-11ea-8354-234c5cfd5143.png)|Blue Fire Ball|800|As a normal fire ball but vulnerable.
+|![](https://user-images.githubusercontent.com/59049844/75354148-cde24a00-58ac-11ea-822f-73aa641f623c.png)|Oil Barrel|| Static fire barrel that if a player touches its fires, he dies.|
+|![](https://user-images.githubusercontent.com/59049844/75354249-f9fdcb00-58ac-11ea-9824-3527c362b9fc.png)|Yellow Barrel|300| Barrels that move both horizontally and vertically that will kill the player if he touches it.|
+|![](https://user-images.githubusercontent.com/59049844/75353968-822fa080-58ac-11ea-88dc-8a850dfa7b58.png)|Blue Barrel|500| Same as yellow barrel but if touches a oil barrel, a fireball will spawn.
+|![](https://user-images.githubusercontent.com/59049844/75354475-4fd27300-58ad-11ea-91ff-5e2466883591.png)|Fire Ball|| Enemies that follow the player.|
+|![](https://user-images.githubusercontent.com/59049844/75351101-db490580-58a7-11ea-8354-234c5cfd5143.png)|Blue Fire Ball|800|As a normal fire ball but vulnerable.
 |      ![]( https://user-images.githubusercontent.com/59049844/75349554-4b09c100-58a5-11ea-9ede-9b1d6dd9fe77.png )   | Donkey kong|| Boss whos moves horizontally and kills the player he touches him.|
 
 
