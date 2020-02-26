@@ -77,6 +77,5 @@ The game has 4 levels. Each level is analyzed and it's content, items and enemie
 |![](https://user-images.githubusercontent.com/59049844/75357388-975afe00-58b1-11ea-9c38-0ce9dadd11c4.png)|Blue Fire Ball 2|800|As a normal fireball 2 but vulnerable.
 |![](https://user-images.githubusercontent.com/59049844/75354690-b35ca080-58ad-11ea-8643-2a67933a7167.png)|Donkey kong|| Boss whos moves horizontally and kills the player he touches him.|
 
-
-
+# Gameplay
 
