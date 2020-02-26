@@ -1,3 +1,27 @@
 # Music
 ## Title Theme
 ![](https://user-images.githubusercontent.com/20298478/75379037-05fd8300-58d5-11ea-9f37-d863e8fb494f.png)
+
+## Game Start 1 & 2
+![](https://user-images.githubusercontent.com/20298478/75380277-039c2880-58d7-11ea-9d55-193afce5b008.png)
+
+## Stage Theme
+![](https://user-images.githubusercontent.com/20298478/75380421-507fff00-58d7-11ea-8b33-e3c8a9d657d1.png)
+
+## Hammer Time
+![](https://user-images.githubusercontent.com/20298478/75380586-93da6d80-58d7-11ea-9b5a-003b219ce974.png)
+
+## Stage Clear
+![](https://user-images.githubusercontent.com/20298478/75381131-7f4aa500-58d8-11ea-8645-758145e80418.png)
+
+## Dead JumpMan
+![](https://user-images.githubusercontent.com/20298478/75381260-bf118c80-58d8-11ea-8cf7-9de578f72e60.png)
+
+## Final Stage
+![](https://user-images.githubusercontent.com/20298478/75381366-ed8f6780-58d8-11ea-8e0b-1cbe88caf510.png)
+
+## Ending Theme
+![](https://user-images.githubusercontent.com/20298478/75381587-4828c380-58d9-11ea-889d-222f3091d7c2.png)
+
+## Bonus Running Out
+![](https://user-images.githubusercontent.com/20298478/75381775-ad7cb480-58d9-11ea-9581-2ebb63a82df4.png)
