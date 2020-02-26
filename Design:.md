@@ -18,6 +18,6 @@ The game has 4 levels. Each level is analyzed and it's content, items and enemie
 ### Enemies
 | __Image__ | __Name__   | __Points__ | __Description__ | 
 |-----------|------------|------------|------------|
-|      https://user-images.githubusercontent.com/59049844/75349105-63c5a700-58a4-11ea-8587-bf4c4eda1920.png     | Oil Barrel|--------| Static fire barrel that if a player touches its fires, he dies|
-|    https://user-images.githubusercontent.com/59049844/75349433-10078d80-58a5-11ea-9059-9a015b5e3988.png       | Yellow Barrel|--------| Barrels that move both horizontally and vertically that can kill the player if he touches it|
-|       https://user-images.githubusercontent.com/59049844/75349554-4b09c100-58a5-11ea-9ede-9b1d6dd9fe77.png    | Donkey kong|--------| Boss who can move horizontally and kill the player if it touches him|
+|      ![](https://user-images.githubusercontent.com/59049844/75349105-63c5a700-58a4-11ea-8587-bf4c4eda1920.png)     | Oil Barrel|--------| Static fire barrel that if a player touches its fires, he dies|
+|    ![](https://user-images.githubusercontent.com/59049844/75349433-10078d80-58a5-11ea-9059-9a015b5e3988.png)       | Yellow Barrel|--------| Barrels that move both horizontally and vertically that can kill the player if he touches it|
+|      ![]( https://user-images.githubusercontent.com/59049844/75349554-4b09c100-58a5-11ea-9ede-9b1d6dd9fe77.png )   | Donkey kong|--------| Boss who can move horizontally and kill the player if it touches him|
