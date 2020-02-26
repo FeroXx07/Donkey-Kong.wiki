@@ -78,6 +78,14 @@ The game has 4 levels. Each level is analyzed and it's content, items and enemie
 |![](https://user-images.githubusercontent.com/59049844/75354690-b35ca080-58ad-11ea-8643-2a67933a7167.png)|Donkey kong|| Boss whos moves horizontally and kills the player he touches him.|
 
 # Gameplay
+This is a jump and climb game in the platform genre.
+The objective in the game is to climb until you reach the top where another level starts until the fourth level, where the game ends, but you can continue with some higher difficulty. In the first level, you have to avoid obstacles like barrels jumping, Donkey Kong throws these barrels, and they can fall through the end of each line or through the ladders. And these barrels will stop continuing on the height level of each line where Mario is. If he's on a ladder, the barrels will fall out of the map on the height of the destination of the actual ladder.
 
-The objective in the game is to climb until you reach the top where another level starts until the fourth level, where the game ends. In the first level, you have to avoid obstacles like barrels jumping, Donkey Kong throws these barrels, and they can fall through the end of the each line or through the ladders. And these barrels will stop continuing on the height level of each line where Mario is. If he's on a ladder, the barrels will fall out of the map on the height of the destination of the actual ladder.
+In the second level, there are no more barrels, but there are conveyor belts with minecarts that can one hit the player if touched. Also, these conveyor belts move in an alternating sense and same horizontal direction.
+
+In the third level, there are two vertical elevators, on with upwards sense, other with downwards sense. Also, there is a new enemy that jumps in cosinus pattern and in the ends fall, with another generated in its initial position.
+
+In the fourth and final level the player in order to defeat Kong has to remove some bolts by passing on them to make fall him.
+There is one enemy that is common at all levels, and that is the fireball. These enemies can be defeated by a power-up, which is the hammer, as well you can allso destroy barrels for extra points.
+
 
