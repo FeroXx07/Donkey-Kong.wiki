@@ -38,9 +38,10 @@ The game has 4 levels. Each level is analyzed and it's content, items and enemie
 | __Image__ | __Name__   | __Points__ | __Description__ | 
 |-----------|------------|------------|------------|
 |![](https://user-images.githubusercontent.com/59049844/75355651-1ac72000-58af-11ea-8f00-627eefd9a240.png)|Minecart|300|A blue static minecart that can kill!
-||||
-||||
-||||
+|![](https://user-images.githubusercontent.com/59049844/75354148-cde24a00-58ac-11ea-822f-73aa641f623c.png)|Oil Barrel|| Static fire barrel that if a player touches its fires, he dies.|
+|![](https://user-images.githubusercontent.com/59049844/75354475-4fd27300-58ad-11ea-91ff-5e2466883591.png)|Fire Ball|| Enemies that follow the player.|
+|![](https://user-images.githubusercontent.com/59049844/75354597-87411f80-58ad-11ea-880b-f0a21648670e.png)|Blue Fire Ball|800|As a normal fireball but vulnerable.
+|![](https://user-images.githubusercontent.com/59049844/75354690-b35ca080-58ad-11ea-8643-2a67933a7167.png)| Donkey kong|| Boss whos moves horizontally and kills the player he touches him.|
 
 
 
