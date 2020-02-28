@@ -21,19 +21,34 @@ Audio Link | Screenshot
 
 
 ## Stage Clear
-![](https://user-images.githubusercontent.com/20298478/75381131-7f4aa500-58d8-11ea-8645-758145e80418.png)
+Audio Link | Screenshot
+:------------ |:-------------:
+[Stage Clear Audio](https://github.com/FeroXx07/Donkey-Kong/blob/master/Donkey%20Kong%20(NES)%20Music%20-%20Stage%20Clear.ogg) | ![](https://user-images.githubusercontent.com/20298478/75381131-7f4aa500-58d8-11ea-8645-758145e80418.png)
+
 
 ## Dead JumpMan
-![](https://user-images.githubusercontent.com/20298478/75381260-bf118c80-58d8-11ea-8cf7-9de578f72e60.png)
+Audio Link | Screenshot
+:------------ |:-------------:
+[Dead JumpMan Audio](https://github.com/FeroXx07/Donkey-Kong/blob/master/Donkey%20Kong%20(NES)%20Music%20-%20Dead%20Mario.ogg) | ![](https://user-images.githubusercontent.com/20298478/75381260-bf118c80-58d8-11ea-8cf7-9de578f72e60.png)
+
 
 ## Final Stage
-![](https://user-images.githubusercontent.com/20298478/75381366-ed8f6780-58d8-11ea-8e0b-1cbe88caf510.png)
+Audio Link | Screenshot
+:------------ |:-------------:
+[Final Stage Audio](https://github.com/FeroXx07/Donkey-Kong/blob/master/Donkey%20Kong%20(NES)%20Music%20-%20Final%20Stage.ogg) | ![](https://user-images.githubusercontent.com/20298478/75381366-ed8f6780-58d8-11ea-8e0b-1cbe88caf510.png)
+
 
 ## Ending Theme
-![](https://user-images.githubusercontent.com/20298478/75381587-4828c380-58d9-11ea-889d-222f3091d7c2.png)
+Audio Link | Screenshot
+:------------ |:-------------:
+[Ending Theme Audio](https://github.com/FeroXx07/Donkey-Kong/blob/master/Donkey%20Kong%20(NES)%20Music%20-%20Ending%20Theme.ogg) | ![](https://user-images.githubusercontent.com/20298478/75381587-4828c380-58d9-11ea-889d-222f3091d7c2.png)
+
 
 ## Bonus Running Out
-![](https://user-images.githubusercontent.com/20298478/75381775-ad7cb480-58d9-11ea-9581-2ebb63a82df4.png)
+Audio Link | Screenshot
+:------------ |:-------------:
+[Bonus Running Out Audio](https://github.com/FeroXx07/Donkey-Kong/blob/master/Donkey%20Kong%20(NES)%20Music%20-%20Bonus%20Running%20Out.ogg) | ![](https://user-images.githubusercontent.com/20298478/75381775-ad7cb480-58d9-11ea-9581-2ebb63a82df4.png)
+
 
 # Sound Effects
 ## JumpMan Walking
