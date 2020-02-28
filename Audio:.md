@@ -52,19 +52,28 @@ Audio Link | Screenshot
 
 # Sound Effects
 ## JumpMan Walking
+[JumpMan Walking SFX](https://github.com/FeroXx07/Donkey-Kong/blob/master/Donkey%20Kong%20SFX%20(Walking).wav)
 
 ## JumpMan Jumping
+[JumpMan Jumping SFX](https://github.com/FeroXx07/Donkey-Kong/blob/master/Donkey%20Kong%20SFX%20(Jump).wav)
 
 ## JumpMan Dies
+[JumpMan Dies SFX](https://github.com/FeroXx07/Donkey-Kong/blob/master/Donkey%20Kong%20SFX%20(JumpMan%20Dies).wav)
 
 ## Donkey Kong SFX
+[Donkey Kong SFX](https://github.com/FeroXx07/Donkey-Kong/blob/master/Donkey%20Kong%20SFX%20(Donkey%20Kong).wav)
 
 ## Donkey Kong Defeated
+[Donkey Kong Defeated SFX](https://github.com/FeroXx07/Donkey-Kong/blob/master/Donkey%20Kong%20SFX%20(DK%20Defeated).wav)
 
 ## Collecting/Destroying item
+[Collecting/Destroying item SFX](https://github.com/FeroXx07/Donkey-Kong/blob/master/Donkey%20Kong%20SFX%20(Coll_Destr%20Item).wav)
 
 ## Avoiding a barrel
+[Avoiding a barrel SFX](https://github.com/FeroXx07/Donkey-Kong/blob/master/Donkey%20Kong%20SFX%20(AvoidingBarrel).wav)
 
 ## Jumper SFX
+[Jumper SFX](https://github.com/FeroXx07/Donkey-Kong/blob/master/Donkey%20Kong%20SFX%20(Jumper%20SFX).wav)
 
 ## Falling
+[Falling SFX](https://github.com/FeroXx07/Donkey-Kong/blob/master/Donkey%20Kong%20SFX%20(Falling).wav)
