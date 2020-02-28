@@ -1,10 +1,13 @@
 # Music
 ## Title Theme
-[Title Theme Audio](desktop/Donkey Kong (NES) Music - Bonus Running Out.ogg "Title Theme Audio")
-![](https://user-images.githubusercontent.com/20298478/75379037-05fd8300-58d5-11ea-9f37-d863e8fb494f.png)
+Audio Link | Screenshot
+:------------ |:-------------:
+[Title Theme Audio](https://github.com/FeroXx07/Donkey-Kong/blob/master/Donkey%20Kong%20(NES)%20Music%20-%20Title%20Theme.ogg) | ![](https://user-images.githubusercontent.com/20298478/75379037-05fd8300-58d5-11ea-9f37-d863e8fb494f.png)
 
 ## Game Start 1 & 2
-![](https://user-images.githubusercontent.com/20298478/75380277-039c2880-58d7-11ea-9d55-193afce5b008.png)
+Audio Link | Screenshot
+:------------ |:-------------:
+[Game Start 1 Audio](https://github.com/FeroXx07/Donkey-Kong/blob/master/Donkey%20Kong%20(NES)%20Music%20-%20Game%20Start%201.ogg) [Game Start 2 Audio](https://github.com/FeroXx07/Donkey-Kong/blob/master/Donkey%20Kong%20(NES)%20Music%20-%20Game%20Start%202.ogg)| ![](https://user-images.githubusercontent.com/20298478/75380277-039c2880-58d7-11ea-9d55-193afce5b008.png)
 
 ## Stage Theme
 ![](https://user-images.githubusercontent.com/20298478/75380421-507fff00-58d7-11ea-8b33-e3c8a9d657d1.png)
