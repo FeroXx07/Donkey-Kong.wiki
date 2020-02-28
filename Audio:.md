@@ -7,13 +7,18 @@ Audio Link | Screenshot
 ## Game Start 1 & 2
 Audio Link | Screenshot
 :------------ |:-------------:
-[Game Start 1 Audio](https://github.com/FeroXx07/Donkey-Kong/blob/master/Donkey%20Kong%20(NES)%20Music%20-%20Game%20Start%201.ogg) [Game Start 2 Audio](https://github.com/FeroXx07/Donkey-Kong/blob/master/Donkey%20Kong%20(NES)%20Music%20-%20Game%20Start%202.ogg)| ![](https://user-images.githubusercontent.com/20298478/75380277-039c2880-58d7-11ea-9d55-193afce5b008.png)
+[Game Start 1 Audio](https://github.com/FeroXx07/Donkey-Kong/blob/master/Donkey%20Kong%20(NES)%20Music%20-%20Game%20Start%201.ogg)<br/>[Game Start 2 Audio](https://github.com/FeroXx07/Donkey-Kong/blob/master/Donkey%20Kong%20(NES)%20Music%20-%20Game%20Start%202.ogg)| ![](https://user-images.githubusercontent.com/20298478/75380277-039c2880-58d7-11ea-9d55-193afce5b008.png)
 
 ## Stage Theme
-![](https://user-images.githubusercontent.com/20298478/75380421-507fff00-58d7-11ea-8b33-e3c8a9d657d1.png)
+Audio Link | Screenshot
+:------------ |:-------------:
+[Stage Theme Audio](https://github.com/FeroXx07/Donkey-Kong/blob/master/Donkey%20Kong%20(NES)%20Music%20-%20Stage%20Theme.ogg) | ![](https://user-images.githubusercontent.com/20298478/75380421-507fff00-58d7-11ea-8b33-e3c8a9d657d1.png)
 
 ## Hammer Time
-![](https://user-images.githubusercontent.com/20298478/75380586-93da6d80-58d7-11ea-9b5a-003b219ce974.png)
+Audio Link | Screenshot
+:------------ |:-------------:
+[Hammer Time Audio](https://github.com/FeroXx07/Donkey-Kong/blob/master/Donkey%20Kong%20(NES)%20Music%20-%20Hammer%20Time.ogg) | ![](https://user-images.githubusercontent.com/20298478/75380586-93da6d80-58d7-11ea-9b5a-003b219ce974.png)
+
 
 ## Stage Clear
 ![](https://user-images.githubusercontent.com/20298478/75381131-7f4aa500-58d8-11ea-8645-758145e80418.png)
