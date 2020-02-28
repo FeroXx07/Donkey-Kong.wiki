@@ -29,18 +29,18 @@
 # Sound Effects
 ## JumpMan Walking
 
-## JumpMan Jumping (X)
+## JumpMan Jumping
 
-## JumpMan Dies (X)
+## JumpMan Dies
 
-## Donkey Kong SFX (X)
+## Donkey Kong SFX
 
-## Donkey Kong Defeated (X)
+## Donkey Kong Defeated
 
-## Collecting/Destroying item (X)
+## Collecting/Destroying item
 
-## Avoiding a barrel (X)
+## Avoiding a barrel
 
-## Jumper SFX (X)
+## Jumper SFX
 
-## Falling (x)
+## Falling
