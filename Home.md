@@ -1,8 +1,6 @@
-# Kobra Productions: Donkey Kong
+# EFE Productions
 
-Logo:
-
-## Game title
+## Donkey Kong
 
 ## Members
 ![](https://www.pastepic.xyz/images/2020/02/28/WhatsApp-Image-2020-02-28-at-10.48.176b14a95fdcd5703d.jpg)
