@@ -1,2 +1,2 @@
 # Mood analysis
-The art mood of the game is 
+Donkey Kong, released in 1981, is set in place where a villain, has captured the princess
