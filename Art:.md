@@ -27,4 +27,6 @@ Keeping in mind the plot of the game, we can't move to a specific era since ther
 
 The beginning of the game is set in a black background with pink girders and cyan stairs. Donkey Kong is on the top of the girders with the princess captured and the hero is at the bottom of the girders. Once the game starts Donkey Kong starts throwing barrels through the beams to hit interrupt the hero's route to save the princess. If the barrels hit the oil barrel placed in the bottom of the girders, these turn into fire balls that harm the hero if he is touched by them. The are also hammers through all the route that once the hero grabs a hammer, he has the possibility of destroying the barrels thrown by Donkey Kong with it. Once the hero arrives to the top of the level, Donkey Kong grabs the princess and takes her to the next stage.
 
+![](https://user-images.githubusercontent.com/60964478/75629329-634d4900-5be1-11ea-8d49-24ca0a405259.jpg)
+
 ### **Level 2**
