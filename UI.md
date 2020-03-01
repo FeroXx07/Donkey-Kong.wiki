@@ -1,4 +1,4 @@
-# Menu UI
+## Menu UI
 ![](https://user-images.githubusercontent.com/60964603/75627153-1744d900-5bce-11ea-9068-7b8028ed2c87.jpg)
 
 In the menu UI we can see four modes, you can select whether you want to play single-player or with another player. The letters A and B determines the difficulty of the platforms, being the A for beginners and the B for experts.
@@ -8,7 +8,7 @@ The Top score will reset to 0 if the rest button (on the control deck) is presse
 Use controller 1 for 1 player games.
 Use controller 2 for 2 player games.
 
-# HUD
+## HUD
 ![](https://user-images.githubusercontent.com/60964603/75628066-c89b3d00-5bd5-11ea-9bbb-808e026edcb3.jpeg)
 
 Talking about the in-game UI we can see in the top of the interface the current score and on its right, the top score made.
