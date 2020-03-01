@@ -11,4 +11,5 @@ Use controller 2 for 2 player games.
 # HUD
 ![](https://user-images.githubusercontent.com/60964603/75628066-c89b3d00-5bd5-11ea-9bbb-808e026edcb3.jpeg)
 
-Talking about the in-game UI
+Talking about the in-game UI we can see in the top of the interface the current score and on its right, the top score made.
+Below, we can see an M with a number below, which means your lifes remaining. On its rightside there is the maximum score you can get on the exact platform you are playing, it usually starts at 5000 and decreases as the time passes. And finally on the right of it there is an L with a number below which means the number of loops (After clearing the fourth round, the first loop is over and it starts the second one, which the number of enemies and their speed increases).
