@@ -1,5 +1,6 @@
 # Menu UI
 ![](https://user-images.githubusercontent.com/60964603/75627153-1744d900-5bce-11ea-9068-7b8028ed2c87.jpg)
+
 In the menu UI we can see four modes, you can select whether you want to play single-player or with another player. The letters A and B determines the difficulty of the platforms, being the A for beginners and the B for experts.
 Press START button to begin.
 If you wish to interrupt plaay in the middle of a game, press Start button. The pause tone will sound and the game will stop. Press the Start button again when you wish to continue playing. The game will continue where you left off.
