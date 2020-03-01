@@ -91,5 +91,6 @@ There is one enemy that is common at all levels, and that is the fireball. These
 # Controls
 ![](https://user-images.githubusercontent.com/59049844/75369035-f2492100-58c2-11ea-9592-1913f65dd63a.png)
 The game used the Radar Scope cabinets and its own version of the arcade cabinets, essentially composed by 4-way joystick and various buttons, of which one is reserved for jumping.
+Due to the fact that the movement is 4-way, you cannot jump diagonally, so this effects on the videogame, making it more difficult.
  
 
