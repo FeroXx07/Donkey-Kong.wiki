@@ -10,7 +10,7 @@
 ### [Montuuh (David Montufo):](https://github.com/Montuuh)
 - Wiki General Analisys & UI theme development
 
-### [Kerali (Victor Jara:)](https://github.com/Kerali):
+### [Kerali (Victor Jara:)](https://github.com/Kerali)
 - Wiki Art theme development
 
 ### [BooStarGamer (Martí Buxeda):](https://github.com/DeathBulleth)
