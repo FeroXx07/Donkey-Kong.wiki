@@ -17,7 +17,7 @@
 - Wiki music & Landing page development
 
 ## Index
-[1. General Analysis](https://github.com/FeroXx07/Donkey-Kong/wiki/General-analysis:)
+[1. General Analysis](https://github.com/FeroXx07/Donkey-Kong/wiki/General-analysis)
 
 [2. Design](https://github.com/FeroXx07/Donkey-Kong/wiki/Design:)
 
