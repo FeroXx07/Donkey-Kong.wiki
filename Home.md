@@ -21,7 +21,7 @@
 
 [2. Design](https://github.com/FeroXx07/Donkey-Kong/wiki/Design:)
 
-[3. UI](https://github.com/FeroXx07/Donkey-Kong/wiki/UI:)
+[3. UI](https://github.com/FeroXx07/Donkey-Kong/wiki/UI)
 
 [4. Audio](https://github.com/FeroXx07/Donkey-Kong/wiki/Audio:)
 
