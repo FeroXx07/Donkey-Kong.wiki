@@ -1,4 +1,3 @@
-# Page Index
 
 # Narrative Structure
 
