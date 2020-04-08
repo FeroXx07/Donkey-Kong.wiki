@@ -16,7 +16,7 @@ Donkey kong is a plataformer game where the main character, Jumpman, has to reac
 
 ### [BooStar (Martí Buxeda):](https://github.com/BooStarGamer)
 - Wiki music & Landing page development
-- Music & SFX creator
+- Music & SFX
 
 ## Index
 [1. General Analysis](https://github.com/FeroXx07/Donkey-Kong/wiki/General-analysis)
