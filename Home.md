@@ -27,4 +27,4 @@ Donkey kong is a plataformer game where the main character, Jumpman, has to reac
 
 [4. Audio](https://github.com/FeroXx07/Donkey-Kong/wiki/Audio:)
 
-[5. Art](https://github.com/FeroXx07/Donkey-Kong/wiki/Art:)
+[5. Art](https://github.com/FeroXx07/Donkey-Kong/wiki/Art)
